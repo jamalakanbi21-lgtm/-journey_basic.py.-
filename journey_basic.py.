@@ -1,0 +1,6 @@
+distance_km = 20
+speed_kmh = 40
+
+travel_minuets = (distance_km / speed_kmh)
+
+print(travel_minuets)
